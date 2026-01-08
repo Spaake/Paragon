@@ -1,0 +1,201 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+}
+
+main {
+    width: 100%;
+    max-width: 2000px;
+    display: flex;
+    flex-direction: row;
+    height: max-content;
+    min-height: 700px;
+    margin: 0 auto 50px auto;
+}
+
+#navbar {
+    position: sticky;
+    top: 0;
+    height: 60px;
+    max-width: 2000px;
+    width: 100%;
+    margin: 0 auto 0 auto;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 999;
+    background: rgba(25, 9, 9, 0.9);
+    backdrop-filter: blur(5px);
+}
+
+.paragon {
+    width: 70px;
+    height: auto;
+}
+
+
+.name {
+    margin-left: 20px;
+    min-width: 200px;
+    max-width: 400px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2.3rem;
+    flex-shrink: 0.5;
+    color: #fee;
+}
+
+.company__name {
+    color: #fee;
+}
+.navigation {
+    max-width: 800px;
+    min-width: 400px;
+    width: 100%;
+    margin-right: 100px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.nav__items {
+    color: #fee;
+}
+
+.content__container {
+    margin: 50px auto 0 auto;
+    display: flex;
+    width: 75%;
+    height: max-content;
+}
+
+.form__section {
+    width: 100%;
+    height: max-content;
+    min-height: 500px;
+    display: flex;
+    flex-direction: row;
+    color: #000;
+}
+
+h1, p, label {
+    color: #000;
+}
+
+.form__image:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url("images/contactimage.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position-x: -195px;
+    filter: grayscale(65%) brightness(65%);
+    z-index: -1;
+}
+
+.form__image {
+    position: relative;
+    height: 500px;
+    min-width: 200px;
+    max-width: 350px;
+    width: 100%;
+    border-radius: 10px 0 0 10px;
+    overflow: hidden;
+}
+.info {
+    margin: 50px 3px 10px 5px;
+    color: #fff;
+    filter: none;
+    font-weight: 600;
+}
+.form__container {
+    background: #eeeeee;
+    border-radius: 0 10px 10px 0;
+}
+
+.contact__article {
+    height: max-content;
+    margin-bottom: 10px;
+}
+
+.contact__h1, .contact__p {
+    margin: 1px 60px 0 10px;
+
+}
+
+form {
+    display: flex;
+    height: 85%;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.labels {
+    height: 50px;
+    flex: 1 35%;
+    display: flex;
+    flex-direction: column;
+    margin: 0 10px 10px 10px;
+}
+.inputs {
+    width: 100%;
+    height: 70px;
+    padding: 10px 10px;
+    background: #f8f8f8;
+    border: solid 1px #ccc;
+    border-radius: 10px;
+}
+
+#question__id {
+    width: 80%;
+    margin-left: 10px;
+}
+
+#question {
+    width: 100%;
+    height: 100px;
+    padding: 12px 20px;
+    box-sizing: border-box;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    background-color: #f8f8f8;
+    font-size: 16px;
+    justify-self: left;
+}
+button {
+    padding: 10px 25px;
+    height: 50px;
+    margin: auto;
+    transition: 0.5s ease-in-out;
+    border-radius: 10px;
+    border: none;
+    background: #fca;
+}
+
+button:hover {
+    background: #f44;
+}
+iframe {
+    width: 35%;
+    height:450px;
+    margin: auto 0 auto 10px;
+
+}
+footer {
+    display: flex;
+    max-width: 2000px;
+    width: 100%;
+    height: 200px;
+    background: #220000;
+    margin: 10px auto 0 auto;
+}
